@@ -1,16 +1,15 @@
 {
-  "versionCode": 207,
-  "versionName": "beta1.29",
+  "versionCode": 229,
+  "versionName": "beta1.39",
   "channel": "0.2",
-  "built": "2026-11-28",
+  "built": "2026-11-29",
   "urls": [
-    "https://github.com/dowoopo/x9k2m7q4/releases/download/beta1.29/ePlay.apk",
-    "https://aka.doubaocdn.com/s/NAQ4U3pk9s",
-    "https://cdn.jsdelivr.net/gh/dowoopo/x9k2m7q4@38fddfe/ePlay.apk",
-    "https://fastly.jsdelivr.net/gh/dowoopo/x9k2m7q4@38fddfe/ePlay.apk",
-    "https://raw.githubusercontent.com/dowoopo/x9k2m7q4/38fddfe/ePlay.apk"
+    "https://raw.githubusercontent.com/dowoopo/x9k2m7q4/ea07ce8c6e712aede414d5caef51ff357a46d909/ePlay.apk",
+    "https://cdn.jsdelivr.net/gh/dowoopo/x9k2m7q4@ea07ce8c6e712aede414d5caef51ff357a46d909/ePlay.apk",
+    "https://fastly.jsdelivr.net/gh/dowoopo/x9k2m7q4@ea07ce8c6e712aede414d5caef51ff357a46d909/ePlay.apk",
+    "https://aka.doubaocdn.com/s/UV9CqgVCsA"
   ],
-  "size": 5284951,
-  "sha256": "0199c6f2d71da0344bacba6dc4c541b4a17b5388c501af3d76879878fac193fc",
-  "notes": "首次连接等待从 30 秒缩短到 12 秒；连接失败后重试更快（1 秒、2 秒），缩短卡在第 5 步的时间。"
+  "size": 5289047,
+  "sha256": "508b60584b383bd9c8685ad0e77d40d8696d63d4f74cf20578755c5db05da7dc",
+  "notes": "连接逻辑回到 beta1.27 的写法；每个版本首次启动自动清理旧残留，旧日志只保留最近 6 份。"
 }
